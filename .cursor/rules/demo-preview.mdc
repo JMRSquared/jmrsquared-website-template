@@ -11,8 +11,10 @@ Demos are unsolicited previews for real businesses. Consent and context must be 
 
 1. `DemoPreviewBanner` — sticky top banner stating this is an unsolicited demo preview, not the official site, removable on request or within 2 weeks
 2. `JmrSquaredAttribution` — credits JMR Squared, links to https://tech.jmrsquared.com/, invites similar-site requests at tech@jmrsquared.com, and explains the demo is not affiliated unless they choose to keep it
+3. `public/_headers` keeps `X-Robots-Tag: noindex` on the pages.dev address, so the demo does not compete with the business's own site in search results. A custom domain is still listed
 
 ## Forbidden
 
 - Removing or hiding the banner / attribution
+- Removing the noindex rule while the site is a demo
 - Implying the demo is the business's official live website

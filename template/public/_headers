@@ -1,0 +1,4 @@
+# A demo must not compete with the business's own website in search results.
+# Only the pages.dev address is hidden. A custom domain is still listed.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

@@ -180,6 +180,7 @@ Every demo must make consent/context obvious:
 - Keep `DemoPreviewBanner` visible site-wide
 - Keep `JmrSquaredAttribution` with unsolicited-demo wording, link to https://tech.jmrsquared.com/, and tech@jmrsquared.com
 - Do not remove the demo banner or attribution
+- Keep the `X-Robots-Tag: noindex` rule in `public/_headers`. A demo must not compete with the business's own website in search results. It covers the pages.dev address only, so a custom domain is still listed
 
 Takedown is manual. The outreach email still promises removal on request and within 2 weeks; humans handle the actual teardown.
 
